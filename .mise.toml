@@ -1,0 +1,6 @@
+[tools]
+node = "24"
+
+[env]
+# プロジェクト固有の環境変数
+_.file = ".env.local"
